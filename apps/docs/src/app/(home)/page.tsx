@@ -1,4 +1,4 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 
 export default function HomePage() {
 	return (
@@ -21,7 +21,7 @@ export default function HomePage() {
 					Read the docs
 				</Link>
 				<Link
-					href="https://github.com/shabirkhan-dev/starter"
+					href="https://github.com/shabirkhan-dev/humanity-one"
 					className="rounded-md border px-4 py-2 text-sm font-medium transition-colors hover:bg-fd-accent"
 				>
 					View repository
@@ -30,3 +30,4 @@ export default function HomePage() {
 		</div>
 	);
 }
+

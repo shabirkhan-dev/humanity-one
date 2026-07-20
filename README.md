@@ -1,4 +1,8 @@
-# Starter
+﻿# Starter
+
+[![CI](https://github.com/shabirkhan-dev/humanity-one/actions/workflows/ci.yml/badge.svg)](https://github.com/shabirkhan-dev/humanity-one/actions/workflows/ci.yml)
+[![Security](https://github.com/shabirkhan-dev/humanity-one/actions/workflows/security.yml/badge.svg)](https://github.com/shabirkhan-dev/humanity-one/actions/workflows/security.yml)
+
 
 Production-ready monorepo starter built with **Bun + Turborepo**.
 
@@ -116,15 +120,15 @@ cp env.docker.example .env
 docker compose up -d --build
 ```
 
-- Web: http://localhost:3000 — Nest: http://localhost:4000 — Postgres: localhost:5433
+- Web: http://localhost:3000 â€” Nest: http://localhost:4000 â€” Postgres: localhost:5433
 - Compose fragments live in `docker/compose/` (no obsolete `version:` key)
 - Optional Rust API: `docker compose --profile rust up -d --build`
 - See [apps/docs](apps/docs) (`/docs/docker`) and [docker/README.md](docker/README.md)
 
 ## Deploy (Vercel + Render + Neon)
 
-- **Web** and **docs** → Vercel (`apps/web/vercel.json`, `apps/docs/vercel.json`)
-- **Nest API** → Render Blueprint (`render.yaml`) with **Neon** `DATABASE_URL`
+- **Web** and **docs** â†’ Vercel (`apps/web/vercel.json`, `apps/docs/vercel.json`)
+- **Nest API** â†’ Render Blueprint (`render.yaml`) with **Neon** `DATABASE_URL`
 - Step-by-step: docs app route `/docs/deploy` (source `apps/docs/content/docs/deploy.mdx`)
 
 ## Reproducible development
@@ -143,7 +147,7 @@ bun --cwd apps/docs run dev
 
 Source MDX: `apps/docs/content/docs/`. Then open:
 
-- [/docs](http://localhost:3002/docs) — docs home
+- [/docs](http://localhost:3002/docs) â€” docs home
 - [/docs/quick-start](http://localhost:3002/docs/quick-start)
 - [/docs/production-roadmap](http://localhost:3002/docs/production-roadmap)
 - [/docs/product-system-design](http://localhost:3002/docs/product-system-design)
@@ -166,3 +170,4 @@ Root quick refs:
 
 Dual-licensed under **MIT** or **Apache-2.0** at your option:
 [LICENSE-MIT](LICENSE-MIT), [LICENSE-Apache-2.0](LICENSE-Apache-2.0).
+
