@@ -4,9 +4,12 @@ import { appDescription, appName } from "@/lib/shared";
 import "./global.css";
 
 export const metadata: Metadata = {
-	title: { default: appName, template: `%s | ${appName}`,
+	title: {
+		default: appName,
+		template: `%s | ${appName}`,
+	},
 	description: appDescription,
-	keywords: ["humanity-one", "humanity", "bun", "turborepo", "monorepo", "nextjs", "nestjs", "expo", "typescript", "fullstack", "docker"],
+	keywords: ["humanity-one", "stem", "coding", "mathematics", "science", "llm", "education", "learning", "edtech", "ai-tutor", "nextjs", "expo"],
 	openGraph: {
 		title: appName,
 		description: appDescription,

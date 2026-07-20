@@ -1,7 +1,7 @@
 ﻿{
   "name": "humanity-one",
-  "description": "Humanity One — STEM domain intelligence for coding, mathematics, and science.",
-  "keywords": ["humanity-one", "humanity", "bun", "turborepo", "monorepo", "nextjs", "nestjs", "expo", "typescript", "fullstack", "docker"],
+  "description": "STEM intelligence platform for coding, mathematics, and science — future domain-trained LLM for deep STEM learning.",
+  "keywords": ["humanity-one", "stem", "coding", "mathematics", "science", "llm", "education", "learning", "edtech", "ai-tutor", "nextjs", "expo"],
   "homepage": "https://github.com/shabirkhan-dev/humanity-one#readme",
   "repository": { "type": "git", "url": "https://github.com/shabirkhan-dev/humanity-one.git" },
   "bugs": { "url": "https://github.com/shabirkhan-dev/humanity-one/issues" },
@@ -60,4 +60,5 @@
     "expo-symbols": "57.0.1"
   }
 }
+
 

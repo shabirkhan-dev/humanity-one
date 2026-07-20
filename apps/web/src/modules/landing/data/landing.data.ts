@@ -13,9 +13,8 @@ import type { IconSvgElement } from "@hugeicons/react";
 
 export const SITE = {
 	name: "Humanity One",
-	title: "Humanity One — STEM intelligence platform",
-	description:
-		"Humanity One — STEM domain intelligence for coding, mathematics, and science.",
+	title: "Humanity One — STEM domain intelligence",
+	description: "STEM intelligence platform for coding, mathematics, and science — future domain-trained LLM for deep STEM learning.",
 } as const;
 
 export const LANDING_COPY = {
@@ -626,4 +625,5 @@ export const FOOTER_COLUMNS: FooterColumn[] = [
 export function dicebearUrl(seed: string): string {
 	return `https://api.dicebear.com/10.x/glass/svg?seed=${encodeURIComponent(seed)}`;
 }
+
 
