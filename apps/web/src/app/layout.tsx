@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 		default: "Humanity One",
 		template: "%s | Humanity One",
 	},
-	description: "Humanity One — Bun + Turborepo monorepo: Next.js, Expo, NestJS, shared UI, CI, Docker, and Dev Container.",
+	description: "Humanity One — STEM domain intelligence for coding, mathematics, and science.",
 	keywords: ["humanity-one", "humanity", "bun", "turborepo", "monorepo", "nextjs", "nestjs", "expo", "typescript", "fullstack", "docker"],
 	applicationName: "Humanity One",
 	creator: "Humanity One",
@@ -25,12 +25,12 @@ export const metadata: Metadata = {
 		locale: "en_US",
 		siteName: "Humanity One",
 		title: "Humanity One",
-		description: "Humanity One — Bun + Turborepo monorepo: Next.js, Expo, NestJS, shared UI, CI, Docker, and Dev Container.",
+		description: "Humanity One — STEM domain intelligence for coding, mathematics, and science.",
 	},
 	twitter: {
 		card: "summary_large_image",
 		title: "Humanity One",
-		description: "Humanity One — Bun + Turborepo monorepo: Next.js, Expo, NestJS, shared UI, CI, Docker, and Dev Container.",
+		description: "Humanity One — STEM domain intelligence for coding, mathematics, and science.",
 	},
 	robots: { index: true, follow: true },
 };

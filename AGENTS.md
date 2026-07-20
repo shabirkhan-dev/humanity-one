@@ -1,12 +1,12 @@
-# Agent instructions (Starter)
+# Agent instructions (Humanity One)
 
 Universal instructions for AI agents (Cursor, Copilot, Claude Code, Windsurf, Cline, Aider, etc.).
 Read this file first when working in this repo.
 
 ## Project overview
 
-Monorepo Starter managed with **Turborepo + Bun**. Apps, shared packages, and
-multi-language scripts, all wired into a single lint/format/build/test surface.
+Monorepo **Humanity One** — a STEM intelligence platform (coding, mathematics, science) with a
+future domain-trained LLM — managed with **Turborepo + Bun**. See `plan.md` for product vision.
 
 ## Documentation
 
@@ -30,7 +30,7 @@ Before any Next.js work, find and read the relevant doc in `node_modules/next/di
 ## Repository layout
 
 ```
-school-os/
+humanity-one/
 ├── apps/
 │   ├── web/             # Next.js (React, Tailwind, shadcn-style UI)
 │   ├── mobile/          # Expo Router + NativeWind app (TypeScript)

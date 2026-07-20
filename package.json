@@ -1,6 +1,6 @@
 ﻿{
   "name": "humanity-one",
-  "description": "Humanity One — Bun + Turborepo monorepo: Next.js, Expo, NestJS, shared UI, CI, Docker, and Dev Container.",
+  "description": "Humanity One — STEM domain intelligence for coding, mathematics, and science.",
   "keywords": ["humanity-one", "humanity", "bun", "turborepo", "monorepo", "nextjs", "nestjs", "expo", "typescript", "fullstack", "docker"],
   "homepage": "https://github.com/shabirkhan-dev/humanity-one#readme",
   "repository": { "type": "git", "url": "https://github.com/shabirkhan-dev/humanity-one.git" },

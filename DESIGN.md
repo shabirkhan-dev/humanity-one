@@ -1,19 +1,20 @@
 # Design System Brief
 
-This file is the source of truth for AI agents and humans when creating UI in this Starter.
+This file is the source of truth for AI agents and humans when creating UI in **Humanity One**.
 Keep it updated before generating new screens with Codex, Claude Code, Cursor, v0, Open Design,
 Figma MCP, Onlook, Scamp, or similar tools.
 
 ## Product Intent
 
-This Starter should produce production-grade application interfaces, not generic demo pages.
-Generated UI must feel domain-specific, accessible, responsive, and built from reusable components.
+This **Humanity One** should produce production-grade, pedagogical STEM interfaces — not generic
+chat or demo pages. Generated UI must feel focused on learning: clear problem statements, step-by-step
+reasoning, code/math/science workspaces, and progress tracking across domains.
 
 ## Audience
 
-- Developers starting new products from this monorepo.
-- Designers or product builders using AI tools to explore screens.
-- AI coding agents implementing UI from product briefs, Figma frames, or design-system prompts.
+- STEM learners who need depth in coding, mathematics, and science
+- Educators and self-directed learners building intuition and skills
+- AI coding agents implementing Humanity One learning modules from product briefs
 
 ## Visual Principles
 

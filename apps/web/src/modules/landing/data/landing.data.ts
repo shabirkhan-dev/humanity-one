@@ -13,8 +13,31 @@ import type { IconSvgElement } from "@hugeicons/react";
 
 export const SITE = {
 	name: "Humanity One",
-	title: "Humanity One â€” Bun + Turborepo monorepo",
-	description: "Humanity One — Bun + Turborepo monorepo: Next.js, Expo, NestJS, shared UI, CI, Docker, and Dev Container.",
+	title: "Humanity One — STEM intelligence platform",
+	description:
+		"Humanity One — STEM domain intelligence for coding, mathematics, and science.",
+} as const;
+
+export const LANDING_COPY = {
+	heroBadge: "Built for STEM learners",
+	heroTitlePrimary: "Coding, math, and science",
+	heroTitleSecondary: "with domain intelligence",
+	heroSubtitle:
+		"Humanity One is a STEM learning platform — future domain-trained LLM for programming, mathematics, and science, on a full-stack monorepo.",
+	workflowCardTitle: "Problem set",
+	workflowCardSub: "humanity-one",
+	chatCardTitle: "STEM tutor",
+	chatCardSub: "Humanity One · learning",
+	productHeading: "From first principles to working code — STEM-native intelligence.",
+	productBody:
+		"Humanity One targets deep STEM domains: coding, mathematics, and science. Not general chat — structured learning, reasoning, and problem-solving with a model trained for these fields.",
+	whyLabel: "Why Humanity One",
+	whyHeading: "Built for learners who need real STEM depth.",
+	whySub:
+		"General LLMs spread thin. Humanity One focuses on coding, math, and science as first-class domains.",
+	aboutTitle: "About Humanity One",
+	aboutLead:
+		"Humanity One will combine a production web and mobile stack with a STEM-specialized LLM — tutor, engineer, and scientist in one platform.",
 } as const;
 
 export type NavLink = {
@@ -72,7 +95,7 @@ export const NAV_ITEMS: NavItem[] = [
 			},
 			{
 				label: "About",
-				description: "Why we built Starter",
+				description: "Why we built Humanity One",
 				href: "/about",
 			},
 		],
@@ -135,19 +158,19 @@ export type ChatMessage = {
 export const AGENT_MESSAGES: ChatMessage[] = [
 	{
 		role: "user",
-		text: "Can we scaffold a school product with web + mobile + API?",
+		text: "Why does my binary search return -1 on a sorted array?",
 	},
 	{
 		role: "agent",
-		text: "Starter already ships all three â€” plus docs and a Rust binary.",
+		text: "Your mid calculation overflows — use left + (right - left) / 2 and walk through bounds.",
 	},
 	{
 		role: "agent",
-		text: "Shared @school-os/ui and typescript-config keep stacks consistent.",
+		text: "Humanity One traces the invariant: lo/hi shrink until the target slot is found or empty.",
 	},
 	{
 		role: "agent",
-		text: "Run bun install && bun run dev â€” Turbo starts the workspace.",
+		text: "Want a similar problem set to lock in off-by-one debugging?",
 	},
 ];
 
@@ -168,9 +191,9 @@ export const CUSTOMER_LOGOS: CustomerLogo[] = [
 ];
 
 export const PRODUCT_BULLETS: string[] = [
-	"Five apps in one workspace â€” web, mobile, Nest, docs, Rust",
-	"Shared UI tokens and TypeScript configs via @school-os/*",
-	"Hooks, CI, architecture boundaries, and Compose out of the box",
+	"Coding — languages, algorithms, debugging, and project-based learning",
+	"Mathematics — proofs, problem sets, and step-by-step reasoning",
+	"Science — physics, chemistry, biology, and applied experiments",
 ];
 
 export type IncidentEvent = {
