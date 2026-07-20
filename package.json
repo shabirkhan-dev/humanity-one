@@ -1,4 +1,4 @@
-﻿{
+{
   "name": "humanity-one",
   "description": "Humanity One — Bun + Turborepo monorepo: Next.js, Expo, NestJS, shared UI, CI, Docker, and Dev Container.",
   "keywords": ["humanity-one", "humanity", "bun", "turborepo", "monorepo", "nextjs", "nestjs", "expo", "typescript", "fullstack", "docker"],
@@ -41,7 +41,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.4.15",
-    "lefthook": "2.1.6",
+    "lefthook": "2.1.10",
     "lightningcss": "1.32.0",
     "turbo": "^2.10.5"
   },
